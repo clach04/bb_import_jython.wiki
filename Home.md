@@ -13,7 +13,7 @@ Main things are:
 
    * https://github.com/clach04/bb_import_jython/releases/tag/v2.2.1_hacked
       * https://github.com/clach04/bb_import_jython/tree/2.5
-   * https://github.com/clach04/jython/releases/tag/v2.2.1_hacked
+   * https://github.com/clach04/bb_import_jython/releases/tag/v2.5.1_hacked
       * https://github.com/clach04/bb_import_jython/tree/2.2
 
 Get pre-built jar files from https://bitbucket.org/clach04/jython/downloads/
